@@ -1,0 +1,7 @@
+# Public release local state
+.openclaw/
+__pycache__/
+*.pyc
+
+# Generated scenarios (do not commit by default)
+scenarios/generated/
